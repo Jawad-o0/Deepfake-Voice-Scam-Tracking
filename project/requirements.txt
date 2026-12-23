@@ -1,0 +1,10 @@
+# Colab: use the notebook install cell and existing torch.
+transformers>=4.48,<5
+chromadb>=1.0,<2
+librosa>=0.10.2,<0.12
+soundfile>=0.12
+networkx>=3,<4
+numpy
+pandas
+matplotlib
+# Local installations also require torch and FFmpeg.
